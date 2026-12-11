@@ -1,0 +1,1 @@
+Records and recordings for one Atlas Gate Publishing story: A Final Chance for Springfield to Explain, published August 5, 2026. The files here are served to that story page and to the Records Library at atlasgatepublishing.com.
